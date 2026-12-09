@@ -1,0 +1,3 @@
+1234|Advik hingmire|SOAI|200000
+1234567|Advik Hingmire|SOAI|12
+12345|Advik Hingmire|SOAI|12000
